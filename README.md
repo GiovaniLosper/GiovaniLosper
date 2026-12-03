@@ -23,10 +23,12 @@ Demos with made-up data. Built with Claude (Anthropic).
 
 | Project | What it does |
 |---|---|
+| [Staff Hub](https://github.com/GiovaniLosper/staff-hub) ([live demo](https://giovanilosper.github.io/staff-hub/)) | Clock-in, leave requests and two-stage project sign-off with a person approving each step |
+| [FX Planner](https://github.com/GiovaniLosper/fx-planner) ([live demo](https://giovanilosper.github.io/fx-planner/)) | Plans effects and cameras on a 3D set and previews the cue sequence |
 | [Booking Desk](https://github.com/GiovaniLosper/booking-desk) | Live estimates, booking requests and a password-protected admin area |
 | [SFX Call Sheet](https://github.com/GiovaniLosper/sfx-call-sheet) ([live demo](https://giovanilosper.github.io/sfx-call-sheet/)) | Safety checks and gear check-out for an effects crew |
 
-`Python` `SQLite` `JavaScript`
+`JavaScript` `React` `Three.js` `Python` `SQLite`
 
 ## Special effects hardware
 
