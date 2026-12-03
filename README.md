@@ -17,6 +17,17 @@ Working demos with sample data. Each keeps a person in control and has a full wa
 
 `Python` `JavaScript` `HTML` `CSS`
 
+## Web apps
+
+Demos with made-up data. Built with Claude (Anthropic).
+
+| Project | What it does |
+|---|---|
+| [Booking Desk](https://github.com/GiovaniLosper/booking-desk) | Live estimates, booking requests and a password-protected admin area |
+| [SFX Call Sheet](https://github.com/GiovaniLosper/sfx-call-sheet) ([live demo](https://giovanilosper.github.io/sfx-call-sheet/)) | Safety checks and gear check-out for an effects crew |
+
+`Python` `SQLite` `JavaScript`
+
 ## Special effects hardware
 
 ESP32 prototypes with browser demos. **Compiles for ESP32, but not yet tested on real hardware.**
