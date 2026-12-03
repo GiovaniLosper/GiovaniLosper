@@ -19,7 +19,7 @@ Working demos with sample data. Each keeps a person in control and has a full wa
 
 ## Special effects hardware
 
-ESP32 prototypes with browser demos. **Not yet compiled for or tested on real hardware.**
+ESP32 prototypes with browser demos. **Compiles for ESP32, but not yet tested on real hardware.**
 Built with Claude (Anthropic).
 
 | Project | What it does |
